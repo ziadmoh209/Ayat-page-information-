@@ -1,0 +1,80 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: right;
+}
+header{
+    background-color: rgb(58, 50, 50);
+    border-radius: 10px;'
+    background-size: 100% 100%;
+}
+.div-header{
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+}
+section{
+    background-image: linear-gradient( to right, white,black);
+     margin-top: 10%;
+     padding: 5px;
+     border-radius: 40px;
+}
+.div-name   {
+    padding: 5px;
+    margin: 10px;
+    color: white;
+    font-size: 18px;
+}
+.link{
+    padding: 3px;
+    margin: 10px;
+    text-decoration: none;
+}
+.linkroo{
+    text-decoration: none;
+    color: white;
+    margin: 10px;
+    border-bottom: 3px solid red;
+    border-radius: 20px;text-align: center;
+}
+aside{
+     background-image: linear-gradient( to right, white,black);
+     margin-top: 10%;
+     padding: 5px;
+     border-radius: 40px;
+}
+h1{
+    color: white;
+    border: 4PX solid black;
+    background-color: black;
+    border-radius: 20px;
+}
+.img-span{
+    border-radius: 20px;
+}
+H3{
+    color: rgb(39, 39, 163);
+    padding: 2PX;
+    margin: 30PX;
+}
+H4{
+    color: rgb(21, 21, 107);
+    padding: 5px ;
+    margin: 20px;
+}
+footer{
+    background-color:  brown;
+    border-radius: 40px;
+    text-align: center;
+}
+h2{
+    text-align: left;
+    color: white;
+    background-color: red;
+    border-radius: 20px;
+    padding: 3px;
+}
+.div-name-en{
+    text-align: left;
+}
